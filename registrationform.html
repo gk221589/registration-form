@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reg.FORM</title>
+    <style>
+        *{
+            background-color: rgb(2, 2, 62);
+            color: yellow;
+        }
+    </style>
+</head>
+<body>
+  <h1>Course Reg. form</h1>
+  <form style="width: 420px;">
+    <fieldset>
+        <legend style="color: red;">Personal details</legend>
+        <table>
+        <tr>
+            <td><label for="firstname">Frist Name</label></td>
+            <td><input type="text" placeholder="Ex:kishore" maxlength="25" minlength="3" required/></td>
+        </tr>
+        <tr>
+            <td><label for="surname">surname</label></td>
+            <td><input type="text" placeholder="g" required/></td>
+        </tr>
+        <tr>
+             <td><label for="mobilenum">Mobile number</label></td>
+            <td><input type="tel" placeholder="EX:+91 9000513489" required/></td>
+           
+        </tr>
+        <tr>
+            <td><label for="email">Email</label></td>
+            <td> <input type="email" placeholder="EX:@gmail.com" required></td>
+            
+        </tr>
+        <tr>
+            <td><label for="password">password</label></td>
+            <td><input type="password" placeholder="Include atleast 1 UC,1 LC,1 SPL,1 NUM" required/></td>
+        </tr>
+        <tr>
+            <td><label for="cpassword">Conform password</label></td>
+            <td><input type="password" required/></td>
+            
+        </tr>
+        <tr>
+            <td><label for="dob">DOB</label></td>
+            <td><input type="date" required/></td>
+            
+        </tr>
+        <tr>
+            <td><label for="Gender">Gender</label>
+    <td><input name="Gender" type="radio" value="MALE"/>
+    <label>Male</label>
+    <input name="Gender" type="radio" value="FEMALE"/> 
+    <label>Female</label>
+    <input name="Gender" type="radio" value="Others"/>
+    <label>Others</label>
+    </td>
+
+        </tr>
+        <tr>
+            <td><label for="country">select country</label></td></td>
+            <td><select>
+        <option value="">--select Country--</option>
+        <option value="INDIA">INDIA</option>
+        <option value="USA">USA</option>
+        <option value="UK">UK</option>
+    </select></td>
+        </tr>
+        <tr>
+            <td><label for="pic">Upload picture</label></td>
+            <td><input type="file" multiple/></td>
+        </tr>
+    </table>
+    </fieldset>
+    <input type="reset">
+     <input type="submit"/>
+  </form>
+    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+   
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  </form>  
+</body>
+</html>
