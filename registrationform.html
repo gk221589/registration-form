@@ -6,24 +6,160 @@
     <title>Reg.FORM</title>
     <style>
         *{
-            background-color: rgb(2, 2, 62);
-            color: yellow;
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+    
         }
+        body{
+            background-color: black;
+            color: white;
+        }
+        h1{
+            text-align: center;
+            border: 3px solid rgb(4, 4, 10);
+            width: 500px;
+            margin: 5px auto;
+            padding: 20px;
+            border-radius: 20px;
+            box-shadow: 5px 7px 70px aqua;
+            background: linear-gradient(90deg,rgba(75, 123, 211, 0.95),rgba(46, 96, 183, 0.55))
+        }
+        form{
+            background-color: rgb(4, 4, 10);
+            width: 500px;
+            margin: 0px auto;
+            border-radius: 20px;
+            padding: 30px;
+
+        }
+        fieldset{
+            padding:  30px;
+            border: 3px solid rgb(59, 162, 183);
+            border-radius: 25px;
+            padding: 30px;
+            padding-right: 70px;
+            background: linear-gradient(135deg,rgba(26,26,46,0.95),
+            rgba(22,33,62,0.95));
+        }
+        legend{
+        
+            color: #ffffff;
+            font-weight: 900;
+            font-size: 20px;
+            padding: 8px 25px;
+            background: linear-gradient(90deg,#0378ff);
+            border-radius: 15px;
+            border: 2px solid #5ca3e6;
+        }
+
+table{
+    width: 100%;
+
+}
+td{
+    padding: 12px 8px;
+}
+label{
+    color: #ffd500;
+    font-weight: 900;
+    font-size: 15px;
+}
+input,textarea,select{
+    border-radius: 5px;
+    padding: 15px;
+    font-size: 15px;
+    font-weight: 800;
+}
+
+input[required]{
+    border: 2px solid red;
+}
+input[optional]{
+    border: 2px solid green;
+}
+input:focus,select:focus,textarea:focus{
+    background-color: #0378ff;
+    box-shadow: 3px 4px 20px rgb(217,255,0);
+}
+
+input[name="firstname"] + p {
+    display: none;
+    background-color: green;
+    width: 250px;
+    margin-top: 10px;
+    padding: 10px;
+    border-radius: 10px;
+    font-weight: 800;
+
+}
+input[name="firstname"]:focus + p {
+    display: block;
+}
+input[type="radio"]
+{
+    height: 20px;
+    width: 20px;
+    
+}
+input[type="radio"]:checked{
+    height: 40px;
+    width:40px;
+}
+input[type="radio"]:checked + label{
+    font-size: 20px;
+    color: green;
+}
+input[type="email"]~a{
+    height: 20px;
+    display: none;
+}
+input[type="email"]:invalid~.invalid{
+    display: inline;
+
+}
+input[type="email"]:valid~.vaild{
+    display: inline;
+}
+label{
+    margin-right: 50px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
     </style>
 </head>
 <body>
   <h1>Course Reg. form</h1>
-  <form style="width: 420px;">
+  <form style="width: 420px;" action="/Day06-Forms/response.html">
     <fieldset>
-        <legend style="color: red;">Personal details</legend>
+        <legend style="color: white;">Personal details</legend>
         <table>
         <tr>
             <td><label for="firstname">Frist Name</label></td>
-            <td><input type="text" placeholder="Ex:kishore" maxlength="25" minlength="3" required/></td>
+            <td><input type="text" placeholder="Ex:kishore" maxlength="25" minlength="3" required/>
+            <p>Enter Your name</p></td>
         </tr>
         <tr>
             <td><label for="surname">surname</label></td>
-            <td><input type="text" placeholder="g" required/></td>
+            <td><input type="text" placeholder="g" optional/></td>
         </tr>
         <tr>
              <td><label for="mobilenum">Mobile number</label></td>
@@ -32,7 +168,11 @@
         </tr>
         <tr>
             <td><label for="email">Email</label></td>
-            <td> <input type="email" placeholder="EX:@gmail.com" required></td>
+            <td> <input type="email" placeholder="EX:@gmail.com" required>
+            <p>Enter a valid Email</p>
+            <a href="https://www.flaticon.com/free-icons/wrong" title="wrong icons">Wrong icons created by Flat Icons - Flaticon</a>
+            <a href="https://www.flaticon.com/free-icons/ok" title="ok icons">Ok icons created by Flat Icons - Flaticon</a>
+            </td>
             
         </tr>
         <tr>
@@ -75,45 +215,17 @@
         </tr>
     </table>
     </fieldset>
+    <br/>
+    <br>
+    <label for="">Give Your Feedback</label>
+    <textarea style="resize: none;"
+    rows="5"
+    cols="40"
+    name="Feedback"
+    id=""></textarea>
+    <br>
     <input type="reset">
      <input type="submit"/>
   </form>
-    
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-   
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-  </form>  
 </body>
 </html>
